@@ -29,16 +29,16 @@ h2{font-size:28px;text-transform:lowercase}
 .lang button.on{background:#fff;color:var(--blue)}
 
 /* Úvod */
-.hero{padding:clamp(64px,11vw,150px) 0 clamp(56px,9vw,120px)}
-.hero h1{font-size:clamp(38px,12.4vw,168px);line-height:.92;letter-spacing:-.06em;text-transform:uppercase;margin-left:-.04em}
-.line{display:block;width:clamp(120px,20vw,240px);height:5px;border-radius:5px;background:var(--pink);margin:clamp(24px,3.4vw,44px) 0 clamp(16px,2vw,24px)}
-.hero p{font-size:clamp(20px,2.4vw,32px);font-weight:700;letter-spacing:-.03em}
+.hero{padding:72px 0 64px}
+.hero h1{font-size:clamp(36px,12.4vw,132px);line-height:.92;letter-spacing:-.06em;text-transform:uppercase;margin-left:-.04em}
+.hero h1 a{display:block;margin-top:.1em;width:fit-content;color:#ff8fd2}
+.hero h1 i{display:inline-block;font-style:normal;font-weight:700;letter-spacing:0;transition:translate .3s var(--ease)}
+.hero h1 a:hover i{translate:0 .08em}
+.hero p{margin-top:26px;font-size:clamp(20px,2.4vw,32px);font-weight:700;letter-spacing:-.03em}
 
 /* Práce */
-.work{background:var(--dark);color:var(--ink);padding:clamp(56px,7vw,96px) 0}
-.work-head{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:36px}
-.work-head h2{font-size:clamp(36px,4.4vw,56px)}
-.filters{display:flex;gap:6px;flex-wrap:wrap}
+.work{background:var(--dark);color:var(--ink);padding:44px 0 clamp(56px,7vw,96px)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px}
 .filters button{padding:7px 15px;border-radius:99px;font-size:15px;font-weight:600}
 .filters button:hover{background:var(--surface)}
 .filters button.on{background:var(--blue);color:#fff}
@@ -139,6 +139,7 @@ h2{font-size:28px;text-transform:lowercase}
   .top{gap:8px 18px;padding:12px 18px;flex-wrap:wrap;font-size:14px}
   .top nav{order:3;width:100%;gap:20px}
   html{scroll-padding-top:88px}
+  .hero{padding:44px 0 36px}
   .tiles{gap:28px 14px}
   .tile b{font-size:16px}.tile small{font-size:13px;line-height:1.4}
   .row{grid-template-columns:1fr;padding:32px 0}
