@@ -62,6 +62,8 @@ h2{font-size:28px;text-transform:lowercase}
 .row{display:grid;grid-template-columns:240px 1fr;gap:16px 32px;padding:44px 0}
 .row+.row{border-top:1px solid #c9c9d0}
 .lead{font-size:clamp(18px,1.7vw,21px);max-width:46em}
+.prof{display:grid;grid-template-columns:1fr 260px;gap:48px;align-items:center}
+.prof img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:10px}
 .list li{display:flex;justify-content:space-between;gap:24px}
 .list li+li{margin-top:26px}
 .list strong{display:block;font-size:19px;line-height:1.4;letter-spacing:-.02em}
@@ -139,7 +141,7 @@ h2{font-size:28px;text-transform:lowercase}
 .lb-p{left:20px;top:50%;margin-top:-24px}.lb-n{right:20px;top:50%;margin-top:-24px}
 @media (max-width:560px){.lb img{max-width:92vw}.lb-p,.lb-n{top:auto;bottom:20px;margin:0}}
 
-@media (max-width:900px){.tiles{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){.tiles{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:150px minmax(0,1fr)}.prof{grid-template-columns:minmax(0,1fr) 190px;gap:28px}}
 @media (max-width:700px){
   .wrap{padding-inline:18px}
   .top{gap:8px 18px;padding:12px 18px;flex-wrap:wrap;font-size:14px}
@@ -149,6 +151,8 @@ h2{font-size:28px;text-transform:lowercase}
   .tiles{gap:28px 14px}
   .tile b{font-size:16px}.tile small{font-size:13px;line-height:1.4}
   .row{grid-template-columns:1fr;padding:32px 0}
+  .prof{grid-template-columns:1fr;gap:20px}
+  .prof img{order:-1;aspect-ratio:1;object-position:50% 14%}
   .list li{flex-direction:column;gap:0}
   .list time{order:-1}
   .levels ul{display:grid;grid-template-columns:1fr 1fr;gap:12px}.levels li{font-size:15px}
