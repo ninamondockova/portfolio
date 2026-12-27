@@ -1,6 +1,6 @@
 /* Portfólio – rovnaký štýl ako CV: modrá mriežka, čierna, svetlá, ružová linka */
 :root{
-  --blue:#2346e8;--pink:#f03fb0;--dark:#0b0b0d;--paper:#f3f3f5;--grey:#55555f;
+  --blue:#2346e8;--pink:#ff3da5;--dark:#0b0b0d;--paper:#f3f3f5;--grey:#55555f;
   --surface:#17181d;--line:rgba(255,255,255,.16);--ink:#f4f4f6;--ease:cubic-bezier(.22,1,.36,1)
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -29,12 +29,18 @@ h2{font-size:28px;text-transform:lowercase}
 .lang button.on{background:#fff;color:var(--blue)}
 
 /* Úvod */
-.hero{padding:72px 0 64px}
+.hero{padding:72px 0 44px}
 .hero h1{font-size:clamp(36px,12.4vw,132px);line-height:.92;letter-spacing:-.06em;text-transform:uppercase;margin-left:-.04em}
-.hero h1 a{display:block;margin-top:.1em;width:fit-content;color:#ff8fd2}
-.hero h1 i{display:inline-block;font-style:normal;font-weight:700;letter-spacing:0;transition:translate .3s var(--ease)}
-.hero h1 a:hover i{translate:0 .08em}
 .hero p{margin-top:26px;font-size:clamp(20px,2.4vw,32px);font-weight:700;letter-spacing:-.03em}
+
+/* Ružový pás Portfolio */
+.band{font-size:clamp(36px,12.4vw,132px);line-height:1;letter-spacing:-.06em;text-transform:uppercase}
+.band a{display:block;background:var(--pink);color:var(--dark)}
+.band .wrap{display:flex;justify-content:space-between;padding-block:.2em .2em}
+.band [data-i]{margin-left:-.04em}
+.band i{font-style:normal;font-weight:700;letter-spacing:0;transition:translate .3s var(--ease)}
+.band a:hover i{translate:0 .08em}
+.band a:focus-visible{outline-color:#fff;outline-offset:-6px}
 
 /* Práce */
 .work{background:var(--dark);color:var(--ink);padding:44px 0 clamp(56px,7vw,96px)}
@@ -48,7 +54,7 @@ h2{font-size:28px;text-transform:lowercase}
 .tile .img .hv{position:absolute;inset:0;opacity:0;transition:opacity .45s ease;pointer-events:none}
 .tile .img .hv.on{opacity:1}
 .tile b{display:block;font-size:18px;font-weight:700;letter-spacing:-.02em}
-.tile:hover b{color:#ff7fcb}
+.tile:hover b{color:var(--pink)}
 .tile small{display:block;font-size:14px;color:#a5a7b1;text-transform:lowercase}
 
 /* O mne – riadky ako v CV */
@@ -80,7 +86,7 @@ h2{font-size:28px;text-transform:lowercase}
 .modal{position:fixed;inset:0;z-index:50;background:var(--dark);color:var(--ink);overflow:auto;display:none}
 .modal.open{display:block}
 .m-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:20px;padding:14px 28px;background:var(--dark);border-bottom:1px solid var(--line);font-size:14px;font-weight:600}
-.m-bar button:hover{color:#ff7fcb}
+.m-bar button:hover{color:var(--pink)}
 .m-bar #mNum{color:#a5a7b1}
 .m-close{margin-left:auto}
 .m-body{max-width:1080px;margin:0 auto;padding:clamp(28px,4.5vw,60px) clamp(18px,4vw,48px) 70px}
@@ -139,7 +145,7 @@ h2{font-size:28px;text-transform:lowercase}
   .top{gap:8px 18px;padding:12px 18px;flex-wrap:wrap;font-size:14px}
   .top nav{order:3;width:100%;gap:20px}
   html{scroll-padding-top:88px}
-  .hero{padding:44px 0 36px}
+  .hero{padding:44px 0 32px}
   .tiles{gap:28px 14px}
   .tile b{font-size:16px}.tile small{font-size:13px;line-height:1.4}
   .row{grid-template-columns:1fr;padding:32px 0}
