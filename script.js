@@ -11,6 +11,7 @@ try { LANG = localStorage.getItem('lang') || 'en'; } catch (e) {}
 function L(en, sk, dk) { return { en: en, sk: sk || en, dk: dk || en }; }
 var I = {
   en: {
+    pr_h: 'profile', pr_p: 'Multimedia design student with a background in graphic design. I create visual identities, print and digital materials, and I am developing my UI/UX and web design skills. Adobe certified in Illustrator, Photoshop and InDesign.', lg_p: 'Slovak – native, English – B2/C1',
     lab1: 'PORTFOLIO', lab2: 'ABOUT ME', lab3: 'SELECTED PROJECTS', lab4: 'ALL WORK', lab5: 'SKILLS', lab6: 'EXPERIENCE', lab7: "LET'S WORK TOGETHER", lab8: 'THANK YOU',
     cv_tag: 'MULTIMEDIA DESIGN & GRAPHIC DESIGN', nav_work: 'PORTFOLIO', nav_about: 'ABOUT', nav_contact: 'CONTACT', w1: 'VISUALS', w2: 'IDEAS', w3: 'STORIES',
     ab_h1: 'NINA', ab_h2: 'MONDOČKOVÁ',
@@ -24,12 +25,13 @@ var I = {
     end_sub: 'PORTFOLIO', to_top: 'BACK TO TOP ↑',
     f_all: 'ALL', f_brand: 'BRANDING', f_print: 'PRINT', f_ui: 'UI/UX', f_intern: 'INTERNSHIP',
     hs_title: 'Selected projects', hs_hint: 'Scroll →', hs_all: 'All work', hs_view: 'VIEW', soon: 'SOON',
-    lv_adv: 'Advanced', lv_mid: 'Intermediate', lv_basic: 'Basic',
+    lv_adv: 'Advanced', lv_mid: 'Intermediate', lv_basic: 'Basic', lv_more: 'More software',
     m_close: 'CLOSE', m_prev: 'PREV', m_next: 'NEXT', m_pdf: 'VIEW PDF', m_back: 'BACK TO IMAGES', m_open: 'OPEN PDF ↗', m_flyer: 'DL FLYER PDF ↗', m_doc: 'DOCUMENTATION PDF ↗',
     m_year: 'YEAR', m_scope: 'SCOPE', m_role: 'ROLE',
     t_banners: 'ONLINE BANNERS', t_ppc: 'PPC ADS', t_some: 'SOCIAL MEDIA', t_app: 'APP BANNERS', t_screens: 'APP SCREENS', t_appvideo: 'APP VIDEO', t_manual: 'BRAND MANUAL', cv_dl: 'Download CV', t_ad: 'VIDEO AD', t_story: 'STORYBOARD', t_video: 'ANIMATION', t_event: 'EVENT – POSTER & INVITATION'
   },
   sk: {
+    pr_h: 'profil', pr_p: 'Som študentka multimediálneho dizajnu so základom v grafickom dizajne. Tvorím vizuálne identity, tlačové a digitálne materiály a rozvíjam sa v UI/UX a webdizajne. Mám Adobe certifikáciu na Illustrator, Photoshop a InDesign.', lg_p: 'slovenčina – rodný jazyk, angličtina – B2/C1',
     lab1: 'PORTFÓLIO', lab2: 'O MNE', lab3: 'VYBRANÉ PROJEKTY', lab4: 'VŠETKY PRÁCE', lab5: 'ZRUČNOSTI', lab6: 'SKÚSENOSTI', lab7: 'POĎME TVORIŤ SPOLU', lab8: 'ĎAKUJEM',
     cv_tag: 'MULTIMEDIÁLNY DIZAJN & GRAFICKÝ DIZAJN', nav_work: 'PORTFÓLIO', nav_about: 'O MNE', nav_contact: 'KONTAKT', w1: 'VIZUÁLY', w2: 'NÁPADY', w3: 'PRÍBEHY',
     ab_h1: 'NINA', ab_h2: 'MONDOČKOVÁ',
@@ -43,12 +45,13 @@ var I = {
     end_sub: 'PORTFÓLIO', to_top: 'SPÄŤ HORE ↑',
     f_all: 'VŠETKO', f_brand: 'BRANDING', f_print: 'TLAČ', f_ui: 'UI/UX', f_intern: 'STÁŽ',
     hs_title: 'Vybrané projekty', hs_hint: 'Scrolluj →', hs_all: 'Všetky práce', hs_view: 'ZOBRAZIŤ', soon: 'ČOSKORO',
-    lv_adv: 'Pokročilé', lv_mid: 'Stredne pokročilé', lv_basic: 'Základy',
+    lv_adv: 'Pokročilé', lv_mid: 'Stredne pokročilé', lv_basic: 'Základy', lv_more: 'Ďalší softvér',
     m_close: 'ZAVRIEŤ', m_prev: 'SPÄŤ', m_next: 'ĎALEJ', m_pdf: 'ZOBRAZIŤ PDF', m_back: 'SPÄŤ NA OBRÁZKY', m_open: 'OTVORIŤ PDF ↗', m_flyer: 'DL LETÁK PDF ↗', m_doc: 'DOKUMENTÁCIA PDF ↗',
     m_year: 'ROK', m_scope: 'ROZSAH', m_role: 'ROLA',
     t_banners: 'ONLINE BANNERY', t_ppc: 'PPC REKLAMY', t_some: 'SOCIÁLNE SIETE', t_app: 'APP BANNERY', t_screens: 'OBRAZOVKY APLIKÁCIE', t_appvideo: 'VIDEO APLIKÁCIE', t_manual: 'DIZAJN MANUÁL', cv_dl: 'Stiahnuť CV', t_ad: 'VIDEO REKLAMA', t_story: 'STORYBOARD', t_video: 'ANIMÁCIA', t_event: 'EVENT – PLAGÁT & POZVÁNKA'
   },
   dk: {
+    pr_h: 'profil', pr_p: 'Multimediedesignstuderende med baggrund i grafisk design. Jeg skaber visuelle identiteter samt trykte og digitale materialer og udvikler mine færdigheder inden for UI/UX og webdesign. Adobe-certificeret i Illustrator, Photoshop og InDesign.', lg_p: 'slovakisk – modersmål, engelsk – B2/C1',
     lab1: 'PORTEFØLJE', lab2: 'OM MIG', lab3: 'UDVALGTE PROJEKTER', lab4: 'ALT ARBEJDE', lab5: 'FÆRDIGHEDER', lab6: 'ERFARING', lab7: 'LAD OS ARBEJDE SAMMEN', lab8: 'TAK',
     cv_tag: 'MULTIMEDIEDESIGN & GRAFISK DESIGN', nav_work: 'PORTEFØLJE', nav_about: 'OM MIG', nav_contact: 'KONTAKT', w1: 'VISUALS', w2: 'IDEER', w3: 'HISTORIER',
     ab_h1: 'NINA', ab_h2: 'MONDOČKOVÁ',
@@ -62,7 +65,7 @@ var I = {
     end_sub: 'PORTEFØLJE', to_top: 'TILBAGE TIL TOPPEN ↑',
     f_all: 'ALT', f_brand: 'BRANDING', f_print: 'TRYK', f_ui: 'UI/UX', f_intern: 'PRAKTIK',
     hs_title: 'Udvalgte projekter', hs_hint: 'Scroll →', hs_all: 'Alt arbejde', hs_view: 'SE', soon: 'SNART',
-    lv_adv: 'Avanceret', lv_mid: 'Mellemniveau', lv_basic: 'Grundlæggende',
+    lv_adv: 'Avanceret', lv_mid: 'Mellemniveau', lv_basic: 'Grundlæggende', lv_more: 'Mere software',
     m_close: 'LUK', m_prev: 'FORRIGE', m_next: 'NÆSTE', m_pdf: 'SE PDF', m_back: 'TILBAGE TIL BILLEDER', m_open: 'ÅBN PDF ↗', m_flyer: 'DL BROCHURE PDF ↗', m_doc: 'DOKUMENTATION PDF ↗',
     m_year: 'ÅR', m_scope: 'OMFANG', m_role: 'ROLLE',
     t_banners: 'ONLINE BANNERE', t_ppc: 'PPC ANNONCER', t_some: 'SOCIALE MEDIER', t_app: 'APP BANNERE', t_screens: 'APPSKÆRME', t_appvideo: 'APPVIDEO', t_manual: 'DESIGNMANUAL', cv_dl: 'Download CV', t_ad: 'VIDEOREKLAME', t_story: 'STORYBOARD', t_video: 'ANIMATION', t_event: 'EVENT – PLAKAT & INVITATION'
@@ -163,7 +166,7 @@ var FILTER = 'all';
 function renderFilters() {
   var cats = [['all', 'f_all'], ['brand', 'f_brand'], ['print', 'f_print'], ['ui', 'f_ui'], ['intern', 'f_intern']];
   $('#filters').innerHTML = cats.map(function (c) {
-    return '<button data-f="' + c[0] + '" class="ftab' + (FILTER === c[0] ? ' on' : '') + '">' + esc(t(c[1]).toLowerCase()) + '</button>';
+    return '<button data-f="' + c[0] + '" class="' + (FILTER === c[0] ? 'on' : '') + '">' + esc(t(c[1]).toLowerCase()) + '</button>';
   }).join('');
 }
 function year(p) {
@@ -173,14 +176,13 @@ function year(p) {
 function renderTiles() {
   $('#tiles').innerHTML = P.map(function (p) {
     return '<a class="tile" href="#' + p.id + '" data-id="' + p.id + '" data-cat="' + p.cat + '"' + (FILTER === 'all' || FILTER === p.cat ? '' : ' hidden') + '>' +
-      '<div class="img"><img src="' + p.thumb + '" alt="' + esc(p.title) + '" loading="lazy"><span class="view" aria-hidden="true">↗</span></div>' +
-      '<div class="t-meta"><b>' + esc(p.title) + '</b></div><small>' + esc(pick(p.catL)) + '</small></a>';
+      '<div class="img"><img src="' + p.thumb + '" alt="' + esc(p.title) + '" loading="lazy"></div>' +
+      '<b>' + esc(p.title) + '</b><small>' + esc(pick(p.catL)) + '</small></a>';
   }).join('');
 }
 var EDU = [
   { y: '2026 – present', r: L('Multimedia Design', 'Multimedia Design', 'Multimediedesign'), s: L('Business Academy Aarhus, Denmark', 'Business Academy Aarhus, Dánsko', 'Erhvervsakademi Aarhus, Danmark') },
-  { y: '2022 – 2026', r: L('Graphic Design', 'Grafický dizajn', 'Grafisk design'), s: L('Private Secondary School of Art & Animation, Bratislava', 'Súkromná SŠ umelecko-animovanej tvorby, Bratislava', 'Privat gymnasium for kunst & animation, Bratislava') },
-  { y: 'Nov 2024', r: L('Erasmus+ study project', 'Erasmus+ študijný projekt', 'Erasmus+ studieprojekt'), s: L('Riga, Latvia', 'Riga, Lotyšsko', 'Riga, Letland'), id: 'lauma' }
+  { y: '2022 – 2026', r: L('Graphic Design', 'Grafický dizajn', 'Grafisk design'), s: L('Private Secondary School of Art & Animation, Bratislava', 'Súkromná SŠ umelecko-animovanej tvorby, Bratislava', 'Privat gymnasium for kunst & animation, Bratislava') }
 ];
 var JOBS = [
   { y: 'June 2025', r: L('Graphic Designer, Internship', 'Grafická dizajnérka, stáž', 'Grafisk designer, praktik'), s: L('SLARA – Advertising Agency · Super Zoo campaigns', 'SLARA – reklamná agentúra · kampane Super Zoo', 'SLARA – reklamebureau · Super Zoo kampagner'), id: 'superzoo' },
@@ -190,19 +192,34 @@ var JOBS = [
 var CHIPS = ['branding', 'visual identity', 'packaging', 'print', 'editorial', 'layout design', 'typography', 'type design', 'ui/ux', 'web design', 'social media', 'animation', 'wayfinding'];
 /* logo: vlož súbor do image/software/<názov>.svg alebo .png – kým tam nie je, ukáže sa skratka */
 var SOFT = [['Ps', 'Photoshop', 'photoshop'], ['Ai', 'Illustrator', 'illustrator'], ['Id', 'InDesign', 'indesign'], ['Ae', 'After Effects', 'aftereffects'], ['Af', 'Affinity', 'affinity'], ['Fg', 'Figma', 'figma'], ['H5', 'HTML', 'html5'], ['C3', 'CSS', 'css'], ['Js', 'JavaScript', 'javascript'], ['Re', 'React', 'react'], ['Wp', 'WordPress', 'wordpress'], ['Bl', 'Blender', 'blender'], ['Pc', 'Procreate', 'procreate'], ['Dv', 'DaVinci Resolve', 'davinci'], ['VS', 'VS Code', 'vscode'], ['Gh', 'GitHub', 'github']];
+var DATES = {
+  sk: { June: 'jún', Nov: 'november', present: 'súčasnosť' },
+  dk: { June: 'juni', Nov: 'november', present: 'nu' }
+};
+function when(y) { return y.replace(/June|Nov|present/g, function (m) { return (DATES[LANG] || {})[m] || m; }); }
 function listHTML(arr) {
   return arr.map(function (e) {
-    return '<li><b>' + esc(e.y) + '</b><strong>' + esc(pick(e.r)) + '</strong><span>' + esc(pick(e.s)) + '</span>' +
-      (e.id ? '<button data-id="' + e.id + '">' + esc(t('hs_view')).toLowerCase() + ' →</button>' : '') + '</li>';
+    return '<li><div><strong>' + esc(pick(e.r)) + '</strong><span>' + esc(pick(e.s)) + '</span>' +
+      (e.id ? '<button data-id="' + e.id + '">' + esc(t('hs_view')).toLowerCase() + ' →</button>' : '') + '</div><time>' + esc(when(e.y)) + '</time></li>';
   }).join('');
+}
+/* úrovne rovnaké ako v CV; posledný riadok = ďalší softvér bez úrovne. Logá: image/software/ */
+var LEVELS = [
+  ['lv_adv', ['illustrator', 'photoshop', 'indesign', 'html5', 'css']],
+  ['lv_mid', ['figma', 'aftereffects', 'javascript']],
+  ['lv_basic', ['wordpress', 'blender']],
+  ['lv_more', ['affinity', 'procreate', 'davinci', 'react', 'vscode', 'github']]
+];
+function softHTML(id) {
+  var x = SOFT.filter(function (s) { return s[2] === id; })[0];
+  var ext = /affinity|aftereffects|illustrator|indesign|photoshop|procreate/.test(id) ? '.png' : '.svg';
+  return '<li><i><img src="image/software/' + id + ext + '" alt=""></i>' + esc(x[1]) + '</li>';
 }
 function renderAbout() {
   $('#eduList').innerHTML = listHTML(EDU);
   $('#expList').innerHTML = listHTML(JOBS);
-  $('#skillChips').innerHTML = CHIPS.map(function (c) { return '<span>' + esc(c) + '</span>'; }).join('');
-  $('#swList').innerHTML = SOFT.map(function (x) {
-    return '<i data-name="' + esc(x[1]) + '" aria-label="' + esc(x[1]) + '"><b>' + esc(x[0]) + '</b>' +
-      '<img src="image/software/' + x[2] + '.svg" alt="" onload="this.parentNode.classList.add(\'has-logo\')" onerror="if(!this.dataset.p){this.dataset.p=1;this.src=\'image/software/' + x[2] + '.png\'}else{this.remove()}"></i>';
+  $('#skillList').innerHTML = LEVELS.map(function (g) {
+    return '<div><small>' + esc(t(g[0])) + '</small><ul>' + g[1].map(softHTML).join('') + '</ul></div>';
   }).join('');
 }
 
